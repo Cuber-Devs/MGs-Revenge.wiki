@@ -1,1 +1,1 @@
-Welcome to the MGs-Revenge wiki!
+# Üdvözöllek az Emgések Bosszúja wikin
